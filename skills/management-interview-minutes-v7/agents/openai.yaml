@@ -1,0 +1,4 @@
+interface:
+  display_name: "FA 管理层访谈纪要 V7"
+  short_description: "项目访前手册、跨场事实核对、术语增量维护与 Word 管访纪要"
+  default_prompt: "用 $management-interview-minutes-v7 处理本项目。开项先准备访前手册，续作先检索历次纪要，按证据筛选 MEMO，附录仅放新增术语。"
